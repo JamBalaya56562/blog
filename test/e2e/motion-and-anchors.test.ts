@@ -165,13 +165,10 @@ test.describe("Anchor targets clear the sticky header", () => {
     expect(await placement()).toBeLessThan(80)
   })
 
-  test("a table-of-contents click lands below the header", async ({
-    page,
-    viewport,
-  }) => {
+  test("a table-of-contents click lands below the header", async ({ page }) => {
     // The table of contents is `hidden xl:block`.
     test.skip(
-      (viewport?.width ?? 0) < 1280,
+      (page.viewportSize()?.width ?? 0) < 1280,
       "table of contents is desktop-only",
     )
 
