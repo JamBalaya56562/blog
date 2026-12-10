@@ -2,7 +2,6 @@
 bun = "latest"
 lychee = "latest"
 opentofu = "latest"
-pitchfork = "latest"
 rumdl = "latest"
 "github:BtbN/FFmpeg-Builds" = "autobuild-2026-09-30-13-08"
 
