@@ -43,8 +43,7 @@ export type BuildContextState = Readonly<{
 }>
 
 export type BuildContextAction =
-  | { type: "toggle"; pattern: string }
-  | { type: "reset" }
+  { type: "toggle"; pattern: string } | { type: "reset" }
 
 export function initialState(content: BuildContextContent): BuildContextState {
   if (content.entries.length === 0) {

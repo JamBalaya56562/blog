@@ -73,11 +73,7 @@ export type RuleId =
 export type Finding = Readonly<{ rule: RuleId; message: string }>
 
 type Case =
-  | "lower-case"
-  | "sentence-case"
-  | "start-case"
-  | "pascal-case"
-  | "upper-case"
+  "lower-case" | "sentence-case" | "start-case" | "pascal-case" | "upper-case"
 
 /** The cases `config-conventional` forbids for a subject, in its order. */
 const SUBJECT_CASES: readonly Case[] = [
