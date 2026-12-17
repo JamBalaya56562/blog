@@ -45,8 +45,7 @@ export type SemverBumpContent = Readonly<{
 export type SemverBumpState = Readonly<{ included: readonly boolean[] }>
 
 export type SemverBumpAction =
-  | { type: "toggle"; index: number }
-  | { type: "reset" }
+  { type: "toggle"; index: number } | { type: "reset" }
 
 export function initialState(content: SemverBumpContent): SemverBumpState {
   if (content.commits.length === 0) {

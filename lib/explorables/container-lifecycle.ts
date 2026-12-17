@@ -55,13 +55,7 @@ export type ContainerLifecycleContent = Readonly<{
 }>
 
 export type CommandType =
-  | "run"
-  | "runVolume"
-  | "write"
-  | "stop"
-  | "start"
-  | "rm"
-  | "volumeRm"
+  "run" | "runVolume" | "write" | "stop" | "start" | "rm" | "volumeRm"
 
 /** The two commands a figure without a volume does not have. */
 export type VolumeCommand = Extract<CommandType, "runVolume" | "volumeRm">
@@ -79,12 +73,7 @@ export type ContainerAction = { type: CommandType } | { type: "reset" }
 export type StatusKey = PlainStatusKey | VolumeStatusKey
 
 type PlainStatusKey =
-  | "initialPlain"
-  | "ran"
-  | "wrote"
-  | "stopped"
-  | "started"
-  | "removed"
+  "initialPlain" | "ran" | "wrote" | "stopped" | "started" | "removed"
 
 type VolumeStatusKey =
   | "initialVolume"
