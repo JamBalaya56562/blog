@@ -72,7 +72,7 @@ jobs:
             GITHUB_REPO=${{ github.event.repository.name }}
 
       - name: 🥩 Deploy Lambda function with container image
-        uses: aws-actions/aws-lambda-deploy@d496277188b89f0be02d7a2216fc912c0427702a
+        uses: aws-actions/aws-lambda-deploy@7e433b7373c0aa43cf2ca1bd32b3f670e60c5759
         with:
           function-name: ${{ env.LAMBDA_FUNCTION_NAME }}
           package-type: Image
@@ -93,7 +93,7 @@ jobs:
           persist-credentials: false
 
       - name: 🐣 Setup mise
-        uses: jdx/mise-action@v5.6.1
+        uses: jdx/mise-action@v5.6.2
         with:
           install_args: bun
 
