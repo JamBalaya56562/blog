@@ -46,7 +46,7 @@ jobs:
           aws-region: ${{ env.AWS_REGION }}
 
       - name: 🐣 Setup mise
-        uses: jdx/mise-action@v5.7.1
+        uses: jdx/mise-action@v5.8.0
 
       - name: 📦 Fetch the current state
         id: state
